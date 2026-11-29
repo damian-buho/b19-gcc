@@ -4,9 +4,9 @@
 # SPDX-License-Identifier: MIT
 msgid ""
 msgstr ""
-"Project-Id-Version: gcc 0.8.21\n"
+"Project-Id-Version: gcc 0.8.26-6-g7af1a8b\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-gcc/issues\n"
-"POT-Creation-Date: 2026-11-09 15:12+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -66,6 +66,7 @@ msgid "Compile cache: %s"
 msgstr ""
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:13
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 msgid "Extract %s"
 msgstr ""
 
@@ -83,6 +84,19 @@ msgstr ""
 
 #: .container/base/build.d/base/post/100-install-gcc.sh:26
 msgid "GCC %s set as default"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr ""
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
 msgstr ""
 
 #: .container/base/build.d/base/pre/200-setup-sources.sh:13

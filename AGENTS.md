@@ -22,11 +22,12 @@ GCC toolchain base image used as builder stage for compiled-from-source projects
 - `gcc`, `g++`, `gcov` set as system default via `update-alternatives`
 - `gdb`, `valgrind`, `cmake`, `ninja-build`, full GNU toolchain
 - `sccache` (wrapper scripts in `/usr/local/lib/compile-cache/` intercept `gcc`/`g++`/`cc`/`c++`)
+- `mold` linked as `/usr/bin/ld` from a pinned release (`deps/mold/`, `base/post/300-install-mold.sh`); any non-empty `B19_BUILD_DISABLE_MOLD` keeps the system linker
 - Probe-selected CFLAGS and LDFLAGS per arch (AVX2/FMA/SSE4/BMI on amd64; gc-sections/strip/RELRO on ldflags)
 
 ## Inheritable hooks
 
-`compile-gcc/pre/` and `compile-gcc/post/` hooks are `.i.` — all projects using a `compile-gcc` builder stage inherit: APT cacher detection, `setup-build` (CFLAGS/LDFLAGS probe + `MAKEFLAGS=-j{n}`), mold activation, sccache stats.
+`compile-gcc/pre/` and `compile-gcc/post/` hooks are `.i.` — all projects using a `compile-gcc` builder stage inherit: APT cacher detection, `setup-build` (CFLAGS/LDFLAGS probe + `MAKEFLAGS=-j{n}`), sccache stats.
 
 `-j{n}` is the lower of `NUMPROCS × B19_BUILD_PROC_RATIO` and `MEMTOTAL_KB / B19_BUILD_JOB_MEMORY_KB` (2 GiB default, at least one job); `detect-memory` caps `MEMTOTAL_KB` by the cgroup limit, so a build under buildah `--memory` sizes itself to it. The jobs line logs at `warn` when memory wins.
 

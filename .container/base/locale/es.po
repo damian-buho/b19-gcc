@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: b19-gcc\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-gcc/issues\n"
-"POT-Creation-Date: 2026-11-09 15:12+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: 2026-03-22 00:00+0000\n"
 "Last-Translator: b19 team\n"
 "Language-Team: Spanish\n"
@@ -28,7 +28,9 @@ msgstr "memoria"
 msgid ""
 "Jobs: %s by CPU (%s CPUs, ratio %s), %s by memory (%s KB, %s KB per job), %s "
 "wins"
-msgstr "Trabajos: %s por CPU (%s CPU, proporción %s), %s por memoria (%s KB, %s KB por trabajo), gana %s"
+msgstr ""
+"Trabajos: %s por CPU (%s CPU, proporción %s), %s por memoria (%s KB, %s KB "
+"por trabajo), gana %s"
 
 #: .container/base/tools.d/setup-build:106
 #, fuzzy
@@ -69,6 +71,7 @@ msgid "Compile cache: %s"
 msgstr "Caché de compilación: %s"
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:13
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 msgid "Extract %s"
 msgstr "Extraer %s"
 
@@ -88,6 +91,19 @@ msgstr "Establecer gcc-%s como predeterminado"
 #: .container/base/build.d/base/post/100-install-gcc.sh:26
 msgid "GCC %s set as default"
 msgstr "GCC %s establecido como predeterminado"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr "B19_BUILD_DISABLE_MOLD=%s, se mantiene el enlazador del sistema"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr "Enlazar mold como %s"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
+msgstr "LD dice: %s"
 
 #: .container/base/build.d/base/pre/200-setup-sources.sh:13
 msgid "Render %s"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: b19-gcc\n"
 "Report-Msgid-Bugs-To: https://github.com/damian-buho/b19-gcc/issues\n"
-"POT-Creation-Date: 2026-11-09 15:12+0000\n"
+"POT-Creation-Date: 2026-11-29 23:51+0000\n"
 "PO-Revision-Date: 2026-03-22 00:00+0000\n"
 "Last-Translator: b19 team\n"
 "Language-Team: Ukrainian\n"
@@ -29,7 +29,9 @@ msgstr "пам’ять"
 msgid ""
 "Jobs: %s by CPU (%s CPUs, ratio %s), %s by memory (%s KB, %s KB per job), %s "
 "wins"
-msgstr "Завдання: %s за CPU (%s CPU, коефіцієнт %s), %s за пам’яттю (%s КБ, %s КБ на завдання), перемагає %s"
+msgstr ""
+"Завдання: %s за CPU (%s CPU, коефіцієнт %s), %s за пам’яттю (%s КБ, %s КБ на "
+"завдання), перемагає %s"
 
 #: .container/base/tools.d/setup-build:106
 #, fuzzy
@@ -70,6 +72,7 @@ msgid "Compile cache: %s"
 msgstr "Кеш компіляції: %s"
 
 #: .container/base/build.d/base/post/050-install-compile-cache.sh:13
+#: .container/base/build.d/base/post/300-install-mold.sh:14
 msgid "Extract %s"
 msgstr "Розпакувати %s"
 
@@ -89,6 +92,19 @@ msgstr "Встановити gcc-%s за замовчуванням"
 #: .container/base/build.d/base/post/100-install-gcc.sh:26
 msgid "GCC %s set as default"
 msgstr "GCC %s встановлено за замовчуванням"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:24
+msgid "B19_BUILD_DISABLE_MOLD=%s, keeping the system linker"
+msgstr "B19_BUILD_DISABLE_MOLD=%s, залишаємо системний лінкер"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:28
+#: .container/base/build.d/base/post/300-install-mold.sh:31
+msgid "Link mold as %s"
+msgstr "Зв’язати mold як %s"
+
+#: .container/base/build.d/base/post/300-install-mold.sh:35
+msgid "LD says: %s"
+msgstr "LD каже: %s"
 
 #: .container/base/build.d/base/pre/200-setup-sources.sh:13
 msgid "Render %s"
